@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Eswar Kumar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .resume-container {
+            max-width: 900px;
+            margin: 100px auto 0;
+            padding: 2rem;
+            background: var(--card-bg);
+            border-radius: var(--border-radius-large);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-light);
+        }
+
+        .resume-header {
+            text-align: center;
+            padding-bottom: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .resume-header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.025em;
+        }
+
+        .resume-header .subtitle {
+            font-size: 1.125rem;
+            color: var(--primary-color);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .resume-header .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            font-size: 0.875rem;
+            color: var(--secondary-text);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .resume-section {
+            margin-bottom: 2rem;
+        }
+
+        .resume-section h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            letter-spacing: -0.025em;
+        }
+
+        .resume-section h2 i {
+            color: var(--primary-color);
+        }
+
+        .resume-item {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: var(--bg-color);
+            border-radius: var(--border-radius-medium);
+            border: 1px solid var(--border-color);
+        }
+
+        .resume-item h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-color);
+            margin-bottom: 0.25rem;
+        }
+
+        .resume-item .position {
+            font-weight: 500;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .resume-item .period {
+            font-size: 0.875rem;
+            color: var(--secondary-text);
+            margin-bottom: 0.5rem;
+        }
+
+        .resume-item p {
+            color: var(--text-color);
+            line-height: 1.5;
+            margin-bottom: 0.5rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem;
+            background: var(--bg-color);
+            border-radius: var(--border-radius-small);
+            border: 1px solid var(--border-color);
+        }
+
+        .skill-name {
+            font-weight: 500;
+            color: var(--text-color);
+        }
+
+        .skill-level {
+            font-size: 0.875rem;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 100px;
+            left: 2rem;
+            padding: 0.75rem 1rem;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius-medium);
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            box-shadow: var(--shadow-light);
+        }
+
+        .back-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+            border-color: var(--primary-color);
+        }
+
+        @media (max-width: 768px) {
+            .resume-container {
+                margin-top: 80px;
+                padding: 1rem;
+            }
+
+            .resume-header .contact-info {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .back-button {
+                position: static;
+                margin-bottom: 1rem;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-button">
+        <i class="fas fa-arrow-left"></i> Back to Portfolio
+    </a>
+
+    <div class="container">
+        <div class="resume-container">
+            <div class="resume-header">
+                <h1>Eswar Kumar</h1>
+                <div class="subtitle">CSE AIML Student | Aspiring AI/ML Engineer</div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>keswarkumar634@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 8374974445</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Haryana, India</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/kumareswar812</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2><i class="fas fa-user"></i> About Me</h2>
+                <div class="resume-item">
+                    <p>Aspiring AI/ML engineer passionate about building intelligent systems and solving real-world problems through machine learning and data science. Currently pursuing CSE with AIML specialization at Manav Rachna University, with a strong foundation in programming and web development.</p>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+                <div class="resume-item">
+                    <h3>Manav Rachna University</h3>
+                    <div class="position">Bachelor of Technology in Computer Science & Engineering (AIML)</div>
+                    <div class="period">2024 - 2028</div>
+                    <p>Currently in 1st year, focusing on AI/ML technologies, data structures, algorithms, and software engineering principles.</p>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2><i class="fas fa-code"></i> Projects</h2>
+                <div class="resume-item">
+                    <h3>Command Line Calculator</h3>
+                    <div class="position">C Programming Project</div>
+                    <div class="period">2024</div>
+                    <p>Built a command-line calculator to perform arithmetic operations, reinforcing C programming basics including input handling, control flow, and memory management. Deployed on Netlify for easy access.</p>
+                    <p><strong>Technologies:</strong> C Programming, Command Line Interface</p>
+                </div>
+                <div class="resume-item">
+                    <h3>Portfolio Website</h3>
+                    <div class="position">Personal Project</div>
+                    <div class="period">2024</div>
+                    <p>Developed a responsive portfolio website showcasing skills and projects, built with modern web technologies and Apple-inspired design principles.</p>
+                    <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript, Responsive Design</p>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2><i class="fas fa-tools"></i> Skills & Technologies</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <span class="skill-name">C Programming</span>
+                        <span class="skill-level">80%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <span class="skill-level">75%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">HTML5</span>
+                        <span class="skill-level">85%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">CSS3</span>
+                        <span class="skill-level">80%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Git</span>
+                        <span class="skill-level">75%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">GitHub Copilot</span>
+                        <span class="skill-level">80%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Kiro</span>
+                        <span class="skill-level">70%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Antigravity</span>
+                        <span class="skill-level">65%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2><i class="fas fa-language"></i> Languages</h2>
+                <div class="resume-item">
+                    <p><strong>English:</strong> Professional working proficiency</p>
+                    <p><strong>Hindi:</strong> Native proficiency</p>
+                    <p><strong>Telugu:</strong> Native proficiency</p>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2><i class="fas fa-bullseye"></i> Career Objective</h2>
+                <div class="resume-item">
+                    <p>To leverage my skills in AI/ML and software development to create innovative solutions that make a positive impact on society. Seeking opportunities to work with forward-thinking organizations where I can contribute to cutting-edge projects and continue learning in a collaborative environment.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add smooth scrolling and animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate resume items on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Initially hide all resume items
+            document.querySelectorAll('.resume-item').forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(item);
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
